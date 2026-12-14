@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "document_count": 3,
+  "documents": [
+    {
+      "doc_id": "pricing_2025_legacy",
+      "relative_path": "sources/pricing_2025_legacy.md",
+      "bytes": 90,
+      "sha256": "d3c9321c59cf3ec3aecddb0369d4db6164b5e5a100fe8577c9f45944e205e769"
+    },
+    {
+      "doc_id": "pricing_2026_canonical",
+      "relative_path": "sources/pricing_2026_canonical.md",
+      "bytes": 131,
+      "sha256": "cb627248c2be2aa2d7cdd633e041066bb9cb27db561d072e999f78340e44410b"
+    },
+    {
+      "doc_id": "sla_support_policy",
+      "relative_path": "sources/sla_support_policy.md",
+      "bytes": 75,
+      "sha256": "5bca02f7115aa4f9a6cea51bf032bd2ed99c01406fd3811fab54188bffed3223"
+    }
+  ]
+}

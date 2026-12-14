@@ -1,0 +1,15 @@
+Attribution & Non-Endorsement Notice
+
+This repository is an independent community open-source implementation inspired by
+the Knowledge Wiki architectural pattern (one-time corpus distillation into plain
+Markdown with provenance, conflict preservation, and superseded-figure tracking)
+demonstrated in `anthropics/claude-quickstarts` (`managed-agents/knowledge-wiki`,
+MIT License, Copyright (c) 2023 Anthropic).
+
+- Original pattern reference: https://github.com/anthropics/claude-quickstarts
+- Upstream license: MIT License (Copyright (c) 2023 Anthropic)
+- All code, validators, sample corpus, and Korean/English AEO prompts in this
+  repository are original works by Whitehat Marketing Inc. (MIT License).
+
+Disclaimer: This project is NOT affiliated with, sponsored by, or endorsed by
+Anthropic, PBC. "Anthropic" and "Claude" are trademarks of Anthropic, PBC.
